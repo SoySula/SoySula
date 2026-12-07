@@ -1,4 +1,4 @@
- My name is Ethan, you can call me E
+ My name is Ethan, you can call me Su
 ==========================================================================================================================================
 
 IT systems tech fresh out of college
